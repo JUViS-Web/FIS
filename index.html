@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17212b">
+  <meta name="description" content="FIS – virtuelle Fahrgastinformationssimulation">
+  <title>FIS · Fahrgastinformation</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Hauptnavigation">
+      <a class="brand" href="./" aria-label="FIS Startseite">
+        <span class="brand-mark">F</span>
+        <span><strong>FIS</strong><small>Fahrgastinformation</small></span>
+      </a>
+
+      <div class="nav-caption">Arbeitsbereich</div>
+      <nav class="navigation" id="main-navigation">
+        <a class="nav-link is-active" href="#overview" data-view="overview"><span class="nav-icon">▦</span> Übersicht</a>
+        <a class="nav-link" href="#stations" data-view="stations"><span class="nav-icon">▤</span> Bahnhöfe</a>
+        <a class="nav-link" href="#changes" data-view="changes"><span class="nav-icon">↻</span> Änderungen</a>
+        <a class="nav-link" href="#announcements" data-view="announcements"><span class="nav-icon">◖</span> Durchsagen</a>
+        <a class="nav-link" href="#displays" data-view="displays"><span class="nav-icon">▣</span> Anzeiger</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="connection"><span class="status-dot"></span><span>Oberfläche bereit</span></div>
+        <div class="version">FIS · Entwicklungsumgebung</div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">FAHRGASTINFORMATIONSSIMULATION</div>
+          <h1 id="page-title">Übersicht</h1>
+        </div>
+        <div class="user-area"><span class="user-avatar">M</span><span><strong>Lokaler Modus</strong><small>Nicht angemeldet</small></span></div>
+      </header>
+
+      <section class="content" id="view-root" aria-live="polite">
+        <div class="welcome-row">
+          <div>
+            <h2>Leitstellenübersicht</h2>
+            <p>Hier werden später die zugeordneten Bahnhöfe und offenen Fahrgastinformationsänderungen angezeigt.</p>
+          </div>
+          <span class="state-label"><span class="status-dot"></span> Grundsystem gestartet</span>
+        </div>
+
+        <div class="metric-grid">
+          <article class="metric-card"><span class="metric-label">Zugeordnete Bahnhöfe</span><strong>—</strong><small>Noch nicht eingerichtet</small></article>
+          <article class="metric-card"><span class="metric-label">Offene Änderungen</span><strong>—</strong><small>Warten auf Datenanbindung</small></article>
+          <article class="metric-card"><span class="metric-label">Aktive Anzeiger</span><strong>—</strong><small>Noch nicht eingerichtet</small></article>
+          <article class="metric-card"><span class="metric-label">Durchsagen</span><strong>—</strong><small>Manuelle Aktivierung vorgesehen</small></article>
+        </div>
+
+        <div class="section-heading"><div><h2>Arbeitsbereich</h2><p>Die Module werden schrittweise ergänzt.</p></div></div>
+        <div class="module-grid">
+          <article class="module-card"><span class="module-symbol">▤</span><div><h3>Bahnhöfe</h3><p>Bahnhöfe und Leitstellenbereiche verwalten.</p></div><span class="module-state">Geplant</span></article>
+          <article class="module-card"><span class="module-symbol">↻</span><div><h3>Änderungen</h3><p>Echtzeitmeldungen prüfen und manuell freigeben.</p></div><span class="module-state">Geplant</span></article>
+          <article class="module-card"><span class="module-symbol">◖</span><div><h3>Durchsagen</h3><p>Texte prüfen und Durchsagen manuell aktivieren.</p></div><span class="module-state">Geplant</span></article>
+          <article class="module-card"><span class="module-symbol">▣</span><div><h3>Anzeiger</h3><p>Virtuelle Abfahrts- und Ankunftstafeln anzeigen.</p></div><span class="module-state">Geplant</span></article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
